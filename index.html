@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tomurcuk Çocuk Giyim katalog</title>
+<meta name="claude:search" content="Çocuk giyim ürün kataloğu: her takımın renk renk fotoğrafları, kaydırmalı galeri ve ürün adıyla hazır mesaj açan WhatsApp sipariş butonu. Beyaz zeminli, renkli logolu, mobil öncelikli sade bir mağaza vitrini. Ödeme yok, sipariş WhatsApp üzerinden.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#17131a);--soft:light-dark(#fdf1f6,#241b25);--ink:light-dark(#252428,#f4eff3);--mut:light-dark(#66606a,#b9afb8);--mag:light-dark(#c8005a,#ff5fa2);--line:light-dark(#ece6ea,#3a2f3a);--wa:#1faa53;--card:light-dark(#fff,#1f1922)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Baloo 2",system-ui,sans-serif;line-height:1.05;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(16px,4vw)}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px}
+.logo{height:36px;width:auto;background:#fff;border-radius:8px;padding:3px 6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:15px}
+.btn.wa{background:var(--wa);color:#fff}
+.btn.wa:hover{filter:brightness(1.07)}
+.btn svg{width:20px;height:20px;flex:none}
+:focus-visible{outline:3px solid var(--mag);outline-offset:2px}
+.hero{background:var(--soft)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center;padding-block:clamp(28px,5vw,64px)}
+.hero h1{font-size:clamp(34px,5.4vw,52px);font-weight:800}
+.hero p{color:var(--mut);max-width:34em;margin:14px 0 22px;font-size:17px}
+.collage{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.collage img{border-radius:16px;aspect-ratio:2/3;object-fit:cover;background:#fff}
+.collage img:nth-child(2){transform:translateY(-18px)}
+.steps{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0;padding:0;list-style:none;color:var(--mut);font-size:14px}
+.steps b{color:var(--mag)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;padding-block:24px 8px}
+.tab{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:700 15px "Nunito Sans",sans-serif;cursor:pointer}
+.tab[aria-pressed=true]{background:var(--mag);border-color:var(--mag);color:#fff}
+#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:22px;padding-block:16px 48px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.gal{position:relative}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;background:#fff}
+.track::-webkit-scrollbar{display:none}
+.track img{flex:0 0 100%;width:100%;aspect-ratio:2/3;object-fit:cover;scroll-snap-align:center}
+.nav{position:absolute;top:50%;translate:0 -50%;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.9);color:#252428;font-size:22px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.nav.p{left:8px}.nav.n{right:8px}
+.count{position:absolute;left:10px;top:10px;background:rgba(37,36,40,.75);color:#fff;font-size:13px;font-weight:700;padding:2px 10px;border-radius:999px}
+.body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.age{font-weight:700;font-size:15px}
+.code{font-size:13px;font-weight:700;color:var(--mag)}
+#q{flex:1 1 220px;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:16px "Nunito Sans",sans-serif}
+.empty{color:var(--mut);padding:24px 0}
+.body h3{font-size:22px;font-weight:800}
+.body p{margin:0;color:var(--mut);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{min-height:36px;padding:0 12px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:600 14px "Nunito Sans",sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.chip i{width:14px;height:14px;border-radius:50%;border:1px solid rgba(0,0,0,.2)}
+.chip[aria-pressed=true]{border-color:var(--mag);color:var(--mag)}
+.foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding-top:6px}
+.price{font:800 24px "Baloo 2",sans-serif}
+.price small{display:block;font:600 13px "Nunito Sans",sans-serif;color:var(--mut)}
+.ask{font-weight:700;color:var(--mut);font-size:15px}
+.info{background:var(--soft)}
+.info .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:24px;padding-block:40px}
+.info h2{font-size:24px;margin-bottom:6px}
+.info p{margin:0;color:var(--mut)}
+footer{border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding-block:24px;color:var(--mut);font-size:14px}
+.draft{background:#fff4c2;color:#5a4500;font-size:14px;text-align:center;padding:8px 16px}
+.float{position:fixed;right:16px;bottom:max(16px,env(safe-area-inset-bottom));z-index:6;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.collage{order:-1}.hdr-wa span{display:none}.hdr-wa{padding:0 12px}}
+@media(hover:none){.nav{display:none}}
+@media(prefers-reduced-motion:reduce){.track{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="draft" id="draft">Taslak sayfa: WhatsApp numarası henüz eklenmedi, butonlar şimdilik kişi seçerek açılıyor.</div>
+<header><div class="wrap">
+  <img class="logo" src="img/logo.png" alt="Tomurcuk Çocuk Giyim">
+  <a class="btn wa hdr-wa" data-wa="Merhaba, kataloğunuzdaki ürünler hakkında bilgi almak istiyorum." href="#"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.6-.3Z"/></svg><span>WhatsApp'tan yazın</span></a>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>Kış koleksiyonu, renk renk</h1>
+    <p>Kız ve erkek çocuklar için 9 aydan 12 yaşa kadar 31 model takım. Beğendiğiniz ürünün rengini seçin, butona dokunun; WhatsApp'ta ürün adıyla hazır mesaj açılsın, beden ve sipariş için hemen dönelim.</p>
+    <ul class="steps"><li><b>1</b> Ürünü ve rengi seçin</li><li><b>2</b> WhatsApp'tan yazın</li><li><b>3</b> Beden ve kargoyu konuşalım</li></ul>
+  </div>
+  <div class="collage">
+    <img src="img2/533-krmz.jpg" alt="Çilekli hırka takımı">
+    <img src="img2/4048-kahverengi.jpg" alt="Peluş ceket takımı">
+    <img src="img2/3968-kahverengi.jpg" alt="Kapitone yelek takımı">
+  </div>
+</div></section>
+
+<main class="wrap">
+  <div class="tabs" role="group" aria-label="Filtre">
+    <button class="tab" id="f-all" data-f="all" aria-pressed="true">Tümü</button>
+    <button class="tab" id="f-kiz" data-f="kiz" aria-pressed="false">Kız</button>
+    <button class="tab" id="f-erkek" data-f="erkek" aria-pressed="false">Erkek</button>
+    <input id="q" type="search" placeholder="Ürün ya da model kodu ara" aria-label="Ara">
+  </div>
+  <div id="list"></div>
+  <p class="empty" id="empty" hidden>Aramanıza uyan ürün bulunamadı.</p>
+</main>
+
+<section class="info"><div class="wrap">
+  <div><h2>Sipariş nasıl verilir?</h2><p>Ürün kartındaki WhatsApp butonuna dokunun. Çocuğunuzun yaşını ve boyunu yazmanız beden seçimini kolaylaştırır.</p></div>
+  <div><h2>Fiyat</h2><p>Fiyatlar WhatsApp ve Instagram siparişine özeldir. Takım başına, Türk lirası olarak yazılıdır.</p></div>
+  <div><h2>Instagram</h2><p>Yeni ürünleri ilk Instagram hesabımızda paylaşıyoruz: Tomurcuk çocuk giyim.</p></div>
+</div></section>
+
+<footer><div class="wrap"><span>© Tomurcuk Çocuk Giyim</span><span>Sipariş ve bilgi: WhatsApp</span></div></footer>
+
+<a class="btn wa float" data-wa="Merhaba, kataloğunuzdaki ürünler hakkında bilgi almak istiyorum." href="#" aria-label="WhatsApp'tan yazın"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.6-.3Z"/></svg></a>
+
+<script>
+{
+// WhatsApp numarası: ülke kodu ile, boşluksuz. Örnek: "905xxxxxxxxx"
+const WA = "905345760943";
+
+/*URUNLER*/
+const P = [
+{
+"id": "532 / 533",
+"g": "kiz",
+"n": "Çilekli hırka ve kot pantolon takımı",
+"d": "Yakası ve önü çilek işlemeli örgü hırka, çilek detaylı geniş paça kot pantolon.",
+"p": "1.699",
+"c": [
+[
+"Kırmızı",
+"533-krmz.jpg",
+"#c8102e"
+],
+[
+"Krem",
+"533-krem.jpg",
+"#efe6d4"
+],
+[
+"Pembe",
+"533-pembe.jpg",
+"#f3b7c8"
+],
+[
+"Siyah (7–10 yaş)",
+"533-siyah.jpg",
+"#222"
+]
+],
+"y": "3–6 yaş · 7–10 yaş"
+},
+{
+"id": "4048",
+"g": "kiz",
+"n": "Peluş ceket, desenli kazak ve kot pantolon",
+"d": "Uzun tüylü peluş ceket, desenli örgü kazak ve geniş paça kot pantolon.",
+"p": "2.699",
+"c": [
+[
+"Kahverengi",
+"4048-kahverengi.jpg",
+"#6b4430"
+],
+[
+"Krem",
+"4048-krem.jpg",
+"#efe6d4"
+]
+],
+"y": "5–8 yaş"
+},
+{
+"id": "4046",
+"g": "kiz",
+"n": "Fiyonklu peluş ceket ve fırfırlı kot takım",
+"d": "Fiyonk detaylı peluş ceket, örgü kazak ve paçası fırfırlı kot pantolon.",
+"p": "2.299",
+"c": [
+[
+"Beyaz",
+"4046-beyaz.jpg",
+"#f6f4ef"
+],
+[
+"Somon",
+"4046-somon.jpg",
+"#f2a48c"
+]
+],
+"y": "1–4 yaş"
+},
+{
+"id": "4056",
+"g": "kiz",
+"n": "Peluş ceket, hırka ve kot pantolon takımı",
+"d": "Yumuşak peluş ceket, fiyonklu örgü hırka ve fiyonk desenli kot pantolon.",
+"p": "2.299",
+"c": [
+[
+"Krem",
+"4056-krem.jpg",
+"#efe6d4"
+],
+[
+"Pudra",
+"4056-pudra.jpg",
+"#e8c1c0"
+]
+],
+"y": "2–5 yaş"
+},
+{
+"id": "3977",
+"g": "kiz",
+"n": "Fiyonklu hırka ve fiyonk desenli kot takım",
+"d": "Büyük fiyonk detaylı örgü hırka, baskılı tişört ve fiyonk desenli geniş paça kot.",
+"p": "1.699",
+"c": [
+[
+"Kahverengi",
+"3977-kahverengi.jpg",
+"#6b4430"
+],
+[
+"Krem",
+"3977-krem.jpg",
+"#efe6d4"
+],
+[
+"Pudra",
+"3977-pudra.jpg",
+"#e8c1c0"
+]
+],
+"y": "2–5 yaş"
+},
+{
+"id": "3979",
+"g": "kiz",
+"n": "Ponponlu kazak ve fırfırlı kot takım",
+"d": "Ponpon detaylı örgü kazak, bebe yaka gömlek ve paçası fırfırlı kot pantolon.",
+"p": "1.899",
+"c": [
+[
+"Bej",
+"3979-bej.jpg",
+"#d8c3a5"
+],
+[
+"Sütlü kahve",
+"3979-sutlu-kahve.jpg",
+"#a9876a"
+]
+],
+"y": "5–8 yaş"
+},
+{
+"id": "3980",
+"g": "kiz",
+"n": "Kapitone yelek, hırka ve kot pantolon takımı",
+"d": "Kapitone yelek, kolları ponponlu örgü hırka ve açık mavi kot pantolon.",
+"p": "1.999",
+"c": [
+[
+"Bej",
+"3980-bej.jpg",
+"#d8c3a5"
+],
+[
+"Sütlü kahve",
+"3980-sutlu-kahve.jpg",
+"#a9876a"
+]
+],
+"y": "9–24 ay"
+},
+{
+"id": "4017",
+"g": "kiz",
+"n": "Kapitone yelek ve kot pantolon takımı",
+"d": "Fırfır omuzlu kapitone yelek, baskılı sweatshirt ve geniş paça kot pantolon.",
+"p": "1.799",
+"c": [
+[
+"Krem",
+"4017-krem.jpg",
+"#efe6d4"
+]
+],
+"y": "5–8 yaş"
+},
+{
+"id": "11011 / 11024",
+"g": "kiz",
+"n": "Fiyonklu peluş yelek ve etek takımı",
+"d": "Önü fiyonklu peluş yelek, içlik ve kloş etek. Kış için şık bir kombin.",
+"p": "699",
+"c": [
+[
+"Camel",
+"11011-camel.jpg",
+"#c19a6b"
+],
+[
+"Kahverengi",
+"11011-kahverengi.jpg",
+"#6b4430"
+],
+[
+"Pembe",
+"11011-pembe.jpg",
+"#f3b7c8"
+],
+[
+"Vizon",
+"11011-vizon.jpg",
+"#a89a8a"
+]
+],
+"y": "2–5 yaş · 6–9 yaş",
+"pn": "2–5 yaş 699 TL · 6–9 yaş 899 TL"
+},
+{
+"id": "11201",
+"g": "kiz",
+"n": "Peluş yelek, bebe yaka gömlek ve pantolon",
+"d": "Peluş yelek, işlemeli bebe yaka gömlek ve pantolon takımı.",
+"p": "899",
+"c": [
+[
+"Beyaz",
+"11201-beyaz.jpg",
+"#f6f4ef"
+],
+[
+"Kahverengi",
+"11201-kahverengi.jpg",
+"#6b4430"
+],
+[
+"Pembe",
+"11201-pembe.jpg",
+"#f3b7c8"
+]
+],
+"y": "9–24 ay"
+},
+{
+"id": "27-973",
+"g": "kiz",
+"n": "Fiyonk baskılı eşofman takımı",
+"d": "Omzu fiyonklu, fiyonk baskılı sweatshirt ve şeritli eşofman altı.",
+"p": "699",
+"c": [
+[
+"Bordo",
+"27-973-bordo.jpg",
+"#7b1f2b"
+],
+[
+"Kahverengi",
+"27-973-kahverengi.jpg",
+"#6b4430"
+],
+[
+"Koyu Pudra",
+"27-973-koyu-pudra.jpg",
+"#c98f96"
+],
+[
+"Lacivert",
+"27-973-lacivert.jpg",
+"#24345e"
+]
+],
+"y": "2–6 yaş"
+},
+{
+"id": "32156",
+"g": "kiz",
+"n": "Little Friends sweatshirt ve pantolon takımı",
+"d": "Baskılı sweatshirt ve geniş paça çizgili pantolon. Günlük kullanım için rahat ikili.",
+"p": "799",
+"c": [
+[
+"Bordo",
+"32156-bordo.jpg",
+"#7b1f2b"
+],
+[
+"Pembe",
+"32156-pembe.jpg",
+"#f3b7c8"
+]
+],
+"y": "2–6 yaş"
+},
+{
+"id": "538 / 539",
+"g": "kiz",
+"n": "Fiyonk desenli peluş ceket ve pantolon takımı",
+"d": "Kare fiyonk desenli peluş ceket, gömlek ve geniş paça pantolon.",
+"p": "1.599",
+"c": [
+[
+"Açık Bej",
+"538-ack-bej.jpg",
+"#e7d8c2"
+],
+[
+"Pembe (5–8 yaş)",
+"538-pembe.jpg",
+"#f3b7c8"
+],
+[
+"Siyah (9–12 yaş)",
+"539-siyah.jpg",
+"#222"
+]
+],
+"y": "5–8 yaş · 9–12 yaş"
+},
+{
+"id": "564 / 565",
+"g": "kiz",
+"n": "Çiçek işlemeli hırka ve etek takımı",
+"d": "Çiçek aplikeli örgü hırka ve desenli pileli etek.",
+"p": "1.799",
+"c": [
+[
+"Kahverengi",
+"564-kahverengi.jpg",
+"#6b4430"
+],
+[
+"Krem",
+"564-krem.jpg",
+"#efe6d4"
+],
+[
+"Pudra (3–6 yaş)",
+"564-pudra.jpg",
+"#e8c1c0"
+],
+[
+"Pembe (7–10 yaş)",
+"565-pembe.jpg",
+"#f3b7c8"
+]
+],
+"y": "3–6 yaş · 7–10 yaş"
+},
+{
+"id": "614",
+"g": "kiz",
+"n": "Fiyonklu ceket ve kloş etek takımı",
+"d": "Dantel şeritli, büyük fiyonklu ceket ve kloş etek.",
+"p": "1.399",
+"c": [
+[
+"Bej",
+"614-bej.jpg",
+"#d8c3a5"
+],
+[
+"Lacivert",
+"614-lacivert.jpg",
+"#24345e"
+]
+],
+"y": "2–5 yaş"
+},
+{
+"id": "950",
+"g": "kiz",
+"n": "Fiyonklu triko yelek, gömlek ve pantolon",
+"d": "Büyük fiyonk işlemeli triko yelek, bebe yaka gömlek ve geniş paça pantolon.",
+"p": "1.899",
+"c": [
+[
+"Bordo",
+"950-bordo.jpg",
+"#7b1f2b"
+],
+[
+"Kahverengi",
+"950-kahverengi.jpg",
+"#6b4430"
+],
+[
+"Pudra",
+"950-pudra.jpg",
+"#e8c1c0"
+]
+],
+"y": "4–8 yaş"
+},
+{
+"id": "951",
+"g": "kiz",
+"n": "Çizgili hırka ve pantolon takımı",
+"d": "Çizgili örgü hırka, içlik ve düz pantolon.",
+"p": "1.599",
+"c": [
+[
+"Bordo",
+"951-bordo.jpg",
+"#7b1f2b"
+],
+[
+"Pudra",
+"951-pudra.jpg",
+"#e8c1c0"
+]
+],
+"y": "4–8 yaş"
+},
+{
+"id": "4009",
+"g": "erkek",
+"n": "Yelek, ekose gömlek ve pantolon takımı",
+"d": "Kadife yelek, ekose gömlek ve gri pantolon. Okul ve özel günler için.",
+"p": "1.899",
+"c": [
+[
+"Siyah",
+"4009-siyah.jpg",
+"#222"
+]
+],
+"y": "1–4 yaş"
+},
+{
+"id": "4002",
+"g": "erkek",
+"n": "Kot ceket ve kot pantolon takımı",
+"d": "Kot ceket, baskılı tişört ve bağcıklı beli sayesinde kolay giyilen kot pantolon.",
+"p": "1.599",
+"c": [
+[
+"Mavi",
+"4002-mavi.jpg",
+"#4a6f9e"
+]
+],
+"y": "1–4 yaş"
+},
+{
+"id": "3916 / 3929",
+"g": "erkek",
+"n": "Deri ceket, tişört ve pantolon takımı",
+"d": "Yakası peluş suni deri ceket, baskılı tişört ve siyah pantolon.",
+"p": "1.899",
+"c": [
+[
+"Siyah",
+"3929-siyah.jpg",
+"#222"
+]
+],
+"y": "1–4 yaş · 5–8 yaş",
+"pn": "1–4 yaş 1.899 TL · 5–8 yaş 2.299 TL"
+},
+{
+"id": "10337",
+"g": "erkek",
+"n": "Peluş yakalı yelek, sweatshirt ve pantolon",
+"d": "Peluş yakalı kapitone yelek, baskılı sweatshirt ve kadife pantolon.",
+"p": "1.999",
+"c": [
+[
+"Kahverengi",
+"10337-kahverengi.jpg",
+"#6b4430"
+]
+],
+"y": "1–5 yaş"
+},
+{
+"id": "3968 / 3968-1",
+"g": "erkek",
+"n": "Kapitone yelek, çizgili kazak ve kargo kot",
+"d": "Kapitone yelek, çizgili örgü kazak ve kargo cepli kot pantolon.",
+"p": "1.999",
+"c": [
+[
+"Kahverengi",
+"3968-kahverengi.jpg",
+"#6b4430"
+],
+[
+"Lacivert",
+"3968-1-lacivert.jpg",
+"#24345e"
+]
+],
+"y": "1–4 yaş"
+},
+{
+"id": "13054 / 13055",
+"g": "erkek",
+"n": "Gömlek ceket, tişört ve pantolon takımı",
+"d": "Cepli gömlek ceket, baskılı tişört ve siyah pantolon.",
+"p": "1.399",
+"c": [
+[
+"Krem",
+"13054-krem.jpg",
+"#efe6d4"
+],
+[
+"Siyah (1–4 yaş)",
+"13054-siyah.jpg",
+"#222"
+]
+],
+"y": "1–4 yaş · 5–9 yaş"
+},
+{
+"id": "11240 / 11241",
+"g": "erkek",
+"n": "Desenli polar ceket ve pantolon takımı",
+"d": "Etnik desenli fermuarlı polar ceket ve pantolon.",
+"p": "599",
+"c": [
+[
+"Siyah",
+"11240-siyah.jpg",
+"#222"
+],
+[
+"Yeşil-Turuncu",
+"11240-yesil-turuncu.jpg",
+"#5f8a4a"
+]
+],
+"y": "5–8 yaş · 9–12 yaş",
+"pn": "5–8 yaş 599 TL · 9–12 yaş 699 TL"
+},
+{
+"id": "3056",
+"g": "erkek",
+"n": "Kadife gömlek ceket ve pantolon takımı",
+"d": "Kalın fitilli kadife gömlek ceket, baskılı tişört ve kadife pantolon.",
+"p": "1.199",
+"c": [
+[
+"Kahverengi",
+"3056-kahverengi.jpg",
+"#6b4430"
+],
+[
+"Krem",
+"3056-krem.jpg",
+"#efe6d4"
+],
+[
+"Lacivert",
+"3056-lacivert.jpg",
+"#24345e"
+]
+],
+"y": "2–5 yaş"
+},
+{
+"id": "3076",
+"g": "erkek",
+"n": "Zip yaka triko ve pantolon takımı",
+"d": "Fermuarlı polo yaka triko kazak ve kumaş pantolon.",
+"p": "1.099",
+"c": [
+[
+"Açık kahve",
+"3076-ack-kahve.jpg",
+"#b08a66"
+],
+[
+"Koyu kahve",
+"3076-koyu-kahve.jpg",
+"#5a3a26"
+],
+[
+"Krem",
+"3076-krem.jpg",
+"#efe6d4"
+]
+],
+"y": "2–5 yaş"
+},
+{
+"id": "3043",
+"g": "erkek",
+"n": "Triko kazak, gömlek ve kot pantolon",
+"d": "Gömlek yakalı triko kazak ve kot pantolon.",
+"p": "1.299",
+"c": [
+[
+"Lacivert",
+"3043-lacivert.jpg",
+"#24345e"
+],
+[
+"Yeşil",
+"3043-yesil.jpg",
+"#5f8a4a"
+]
+],
+"y": "1–4 yaş"
+},
+{
+"id": "80016 / 90016",
+"g": "erkek",
+"n": "Grand triko kazak, gömlek ve kot pantolon",
+"d": "Yazı işlemeli triko kazak, gömlek ve kot pantolon.",
+"p": "1.399",
+"c": [
+[
+"Lacivert",
+"8016-9016-lacivert.jpg",
+"#24345e"
+]
+],
+"y": "2–9 yaş",
+"pn": "Yaşa göre 1.399 TL veya 1.499 TL"
+},
+{
+"id": "32101",
+"g": "erkek",
+"n": "Brown baskılı sweatshirt ve çizgili pantolon",
+"d": "Baskılı sweatshirt ve çizgili eşofman altı. Rahat ikili takım.",
+"p": "799",
+"c": [
+[
+"Lacivert",
+"32101-lacivert.jpg",
+"#24345e"
+],
+[
+"Siyah",
+"32101-siyah.jpg",
+"#222"
+]
+],
+"y": "2–6 yaş"
+},
+{
+"id": "32102",
+"g": "erkek",
+"n": "Dino Crew sweatshirt ve pantolon takımı",
+"d": "Dino Crew baskılı sweatshirt ve dinozor desenli damalı pantolon.",
+"p": "899",
+"c": [
+[
+"Lacivert",
+"32102-lacivert.jpg",
+"#24345e"
+],
+[
+"Siyah",
+"32102-siyah.jpg",
+"#222"
+],
+[
+"Yeşil",
+"32102-yesil.jpg",
+"#5f8a4a"
+]
+],
+"y": "2–6 yaş"
+},
+{
+"id": "27-173",
+"g": "erkek",
+"n": "Deco Kids eşofman takımı",
+"d": "Şeritli baskılı sweatshirt ve eşofman altı.",
+"p": "699",
+"c": [
+[
+"Füme",
+"27-173-fume.jpg",
+"#555a60"
+],
+[
+"Kahverengi",
+"27-173-kahverengi.jpg",
+"#6b4430"
+]
+],
+"y": "2–6 yaş"
+}
+];
+/*SON*/
+
+const esc = s => String(s).replace(/[&<>"']/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+const link = t => "https://wa.me/" + WA + "?text=" + encodeURIComponent(t);
+const msg = (p, col) => "Merhaba, kataloğunuzdaki " + p.id + " kodlu \"" + p.n + "\"" + (col ? " (renk: " + col + ")" : "") + " hakkında bilgi almak istiyorum. Beden ve fiyat bilgisi alabilir miyim?";
+const ico = document.querySelector(".hdr-wa svg").outerHTML;
+
+const card = p => {
+  const imgs = p.c.map(c => [c[1], p.n + " " + c[0]]);
+  return `<article class="card" data-g="${p.g}" id="${p.id}">
+  <div class="gal">
+    <div class="track" tabindex="0" aria-label="${esc(p.n)} fotoğrafları">${imgs.map((m,i) => `<img loading="${i?'lazy':'eager'}" src="img2/${m[0]}" alt="${esc(m[1])}">`).join("")}</div>
+    ${imgs.length > 1 ? `<button class="nav p" aria-label="Önceki">‹</button><button class="nav n" aria-label="Sonraki">›</button><span class="count">1/${imgs.length}</span>` : ""}
+  </div>
+  <div class="body">
+    <span class="code">Model ${esc(p.id)}</span>
+    <h3>${esc(p.n)}</h3>
+    <div class="age">Beden: ${esc(p.y)}</div>
+    <p>${esc(p.d)}</p>
+    ${p.c.length > 1 ? `<div class="chips">${p.c.map((c,i) => `<button class="chip" data-i="${i}" aria-pressed="${i?'false':'true'}"><i style="background:${c[2]}"></i>${esc(c[0])}</button>`).join("")}</div>` : ""}
+    <div class="foot">
+      ${p.p ? `<div class="price">${p.p} TL<small>${p.pn ? esc(p.pn) : "WhatsApp siparişine özel"}</small></div>` : `<div class="ask">Fiyat için yazın</div>`}
+      <a class="btn wa buy" href="${link(msg(p, p.c.length > 1 ? p.c[0][0] : ""))}" target="_blank" rel="noopener">${ico}Sipariş ver</a>
+    </div>
+  </div>
+</article>`;
+};
+
+const list = document.getElementById("list");
+list.innerHTML = P.map(card).join("");
+if (WA) document.getElementById("draft").remove();
+document.querySelectorAll("[data-wa]").forEach(a => { a.href = link(a.dataset.wa); a.target = "_blank"; a.rel = "noopener"; });
+
+document.querySelectorAll(".card").forEach(el => {
+  const p = P.find(x => x.id === el.id);
+  const tr = el.querySelector(".track"), cnt = el.querySelector(".count"), buy = el.querySelector(".buy");
+  const chips = [...el.querySelectorAll(".chip")];
+  const n = tr.children.length;
+  const at = () => Math.round(tr.scrollLeft / tr.clientWidth);
+  const go = i => tr.scrollTo({left: Math.max(0, Math.min(n-1, i)) * tr.clientWidth, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"});
+  const sync = () => {
+    const i = at();
+    if (cnt) cnt.textContent = (i+1) + "/" + n;
+    if (i < p.c.length && chips.length) {
+      chips.forEach((c,k) => c.setAttribute("aria-pressed", k === i));
+      buy.href = link(msg(p, p.c[i][0]));
+    }
+  };
+  tr.addEventListener("scroll", () => { clearTimeout(tr._t); tr._t = setTimeout(sync, 80); });
+  el.querySelector(".nav.p")?.addEventListener("click", () => go(at()-1));
+  el.querySelector(".nav.n")?.addEventListener("click", () => go(at()+1));
+  tr.addEventListener("keydown", e => { if (e.key === "ArrowLeft") go(at()-1); if (e.key === "ArrowRight") go(at()+1); });
+  chips.forEach((c,i) => c.addEventListener("click", () => go(i)));
+});
+
+let F = "all";
+const norm = s => s.toLocaleLowerCase("tr");
+const apply = () => {
+  const q = norm(document.getElementById("q").value.trim());
+  let n = 0;
+  document.querySelectorAll(".card").forEach(c => {
+    const p = P.find(x => x.id === c.id);
+    const ok = (F === "all" || p.g === F) && (!q || norm(p.id + " " + p.n + " " + p.y + " " + p.c.map(x => x[0]).join(" ")).includes(q));
+    c.hidden = !ok; if (ok) n++;
+  });
+  document.getElementById("empty").hidden = n > 0;
+};
+document.querySelectorAll(".tab").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll(".tab").forEach(t => t.setAttribute("aria-pressed", t === b));
+  F = b.dataset.f; apply();
+}));
+document.getElementById("q").addEventListener("input", apply);
+
+addEventListener("claude:export", e => e.detail.setRows("#list", P.map(p => ({"Ürün": p.n, "Açıklama": p.d, "Renkler": p.c.map(c => c[0]).join(", "), "Kod": p.id, "Beden": p.y, "Fiyat": p.pn || (p.p ? p.p + " TL" : "Fiyat için yazın"), "WhatsApp": link(msg(p, ""))}))));
+}
+</script>
+</body>
+</html>
